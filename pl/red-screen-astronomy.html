@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Czerwony ekran do astronomii: tryb nocny w laptopie</title>
+  <meta name="description" content="Jak zabarwić ekran laptopa z macOS lub Windows na czerwono przy teleskopie i nie stracić widzenia nocnego: ustawienia systemu, czerwona folia i Dozelight.">
+  <meta name="theme-color" content="#0d0a0b">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dozelight">
+  <meta property="og:title" content="Czerwony ekran do astronomii: tryb nocny w laptopie">
+  <meta property="og:description" content="Jak zabarwić ekran laptopa z macOS lub Windows na czerwono przy teleskopie i nie stracić widzenia nocnego: ustawienia systemu, czerwona folia i Dozelight.">
+  <meta property="og:url" content="https://dozelight.github.io/pl/red-screen-astronomy.html">
+  <meta property="og:image" content="https://dozelight.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozelight: bloker światła niebieskiego na Maca">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preload" href="../assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Fraunces-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../platform.js" defer></script>
+  <script data-goatcounter="https://dozelight.goatcounter.com/count" async src="../count.js"></script>
+  <link rel="alternate" hreflang="en" href="https://dozelight.github.io/red-screen-astronomy.html">
+  <link rel="alternate" hreflang="pl" href="https://dozelight.github.io/pl/red-screen-astronomy.html">
+  <link rel="alternate" hreflang="x-default" href="https://dozelight.github.io/red-screen-astronomy.html">
+  <link rel="canonical" href="https://dozelight.github.io/pl/red-screen-astronomy.html">
+  <script type="application/ld+json" data-schema>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://dozelight.github.io/pl/red-screen-astronomy.html#article", "headline": "Czerwony ekran do astronomii na laptopie", "description": "Jak zabarwić ekran laptopa z macOS lub Windows na czerwono przy teleskopie i nie stracić widzenia nocnego: ustawienia systemu, czerwona folia i Dozelight.", "inLanguage": "pl", "url": "https://dozelight.github.io/pl/red-screen-astronomy.html", "mainEntityOfPage": "https://dozelight.github.io/pl/red-screen-astronomy.html", "image": "https://dozelight.github.io/assets/og.jpg", "author": {"@type": "Person", "@id": "https://dozelight.github.io/about.html#artur", "name": "Artur Pereć", "url": "https://dozelight.github.io/about.html"}, "publisher": {"@type": "Organization", "@id": "https://dozelight.github.io/#organization", "name": "Dozelight", "url": "https://dozelight.github.io/", "logo": {"@type": "ImageObject", "url": "https://dozelight.github.io/assets/icon.png", "width": 512, "height": 512}}, "dateModified": "2026-11-09"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://dozelight.github.io/pl/"}, {"@type": "ListItem", "position": 2, "name": "Czerwony ekran do astronomii na laptopie", "item": "https://dozelight.github.io/pl/red-screen-astronomy.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Czy czerwony ekran całkowicie chroni widzenie nocne?", "acceptedAnswer": {"@type": "Answer", "text": "Nie całkowicie. Czerwone światło jest najłagodniejsze dla oczu przyzwyczajonych do ciemności, ale jasny czerwony ekran wciąż na nie wpływa. Ustaw go tak ciemno, jak się da, żeby jeszcze wygodnie czytać, i używaj go tylko wtedy, gdy trzeba."}}, {"@type": "Question", "name": "Czy do astronomii wystarczy Night Shift albo Światło nocne?", "acceptedAnswer": {"@type": "Answer", "text": "Oba kończą się na ciepłym pomarańczu, w którym wciąż jest sporo zieleni i trochę niebieskiego. Do obserwacji potrzebujesz samej czerwieni albo czerwonej folii."}}, {"@type": "Question", "name": "Dlaczego czerwony ekran wciąż świeci?", "acceptedAnswer": {"@type": "Answer", "text": "Większość ekranów w laptopach to LCD, podświetlane od tyłu. Czarne piksele zatrzymują większość podświetlenia, ale nie całe. Dodatkowe przyciemnienie zmniejsza tę poświatę, a czerwona folia filtruje resztę."}}, {"@type": "Question", "name": "Czy Dozelight działa ze Stellarium i innymi planetariami?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Dozelight barwi cały ekran, więc działa z każdą aplikacją, z trybem nocnym albo bez niego, i obejmuje też menu, okna dialogowe i pulpit."}}, {"@type": "Question", "name": "Czy zdjęcia nieba będą czerwone, gdy je obrabiam?", "acceptedAnswer": {"@type": "Answer", "text": "W plikach nie. Dozelight działa przez tablice kolorów wyświetlacza, więc zrzuty ekranu i twoje zdjęcia zachowują prawdziwe kolory. Żeby ocenić kolory na ekranie, wstrzymaj go na godzinę albo dodaj program do obróbki do aplikacji bez ocieplenia."}}]}</script>
+</head>
+<body>
+  <header class="nav scrolled">
+    <a class="brand" href="./" aria-label="Dozelight – strona główna">
+      <img src="../assets/icon-64.png" alt="" width="32" height="32">
+      <span>Dozelight</span>
+    </a>
+    <div class="platform-switch" role="group" aria-label="Platforma">
+      <a href="./" data-choose="mac">macOS</a>
+      <a href="windows.html" data-choose="windows">Windows</a>
+    </div>
+    <nav class="nav-links" aria-label="Poradniki">
+      <a href="night-shift-warmer.html">Cieplejszy Night Shift</a>
+      <a href="red-screen-windows.html">Czerwony ekran w Windows</a>
+      <a href="compare.html">Porównanie</a>
+    </nav>
+    <a class="lang-link" href="../red-screen-astronomy.html" hreflang="en" data-lang="en" title="English" aria-label="PL: przełącz na angielski"><svg viewBox="0 0 16 10" width="18" height="12" style="vertical-align: -1px; margin-right: 6px" aria-hidden="true"><rect width="16" height="5" fill="#fff"/><rect y="5" width="16" height="5" fill="#dc143c"/></svg>PL</a>
+    <a class="button button-small" href="./#download">Pobierz</a>
+  </header>
+
+  <main class="guide">
+    <header class="guide-head">
+      <p class="eyebrow">Poradnik dla Maca i Windows</p>
+      <h1>Czerwony ekran do astronomii na laptopie.</h1>
+      <p class="answer">Astronomowie używają przyćmionego czerwonego światła, bo najmniej przeszkadza oczom przyzwyczajonym do ciemności. Na Macu zabarwisz ekran na czerwono za darmo, włączając <b>Filtry barwne</b> z czerwoną <b>Tintą barwną</b>. Windows nie ma własnego czerwonego trybu. W obu systemach <a href="./">Dozelight</a> wyłącza niebieski i zielony w trybie <b>Tylko czerwień</b>, schodzi poniżej najniższej jasności dzięki <b>Dodatkowemu przyciemnieniu</b>, a filtrem <b>Ciemnia</b> zamienia strony w czarne z czerwonym tekstem. Przy poważnych obserwacjach najskuteczniejsza wciąż jest czerwona folia na ekranie.</p>
+      <p class="fineprint">Zaktualizowano 9 listopada 2026.</p>
+      <p class="fineprint byline">Autor: <a href="about.html">Artur Pereć</a>, twórca Dozelight.</p>
+    </header>
+
+    <section class="guide-more">
+      <h2>Dlaczego czerwień i dlaczego przyćmiona</h2>
+      <p>W ciemności oczy powoli stają się czulsze. To adaptacja do ciemności. Brytyjskie Stowarzyszenie Astronomiczne (British Astronomical Association, BAA) pisze, że pełna adaptacja może trwać 15–20 minut albo dłużej, a jedno spojrzenie na jasne białe światło przekreśla ją w mgnieniu oka. Czerwone światło jest najłagodniejsze dla oczu przyzwyczajonych do ciemności, dlatego obserwatorzy używają czerwonych latarek, a amerykańska Służba Parków Narodowych radzi szukać czerwonego trybu w aplikacjach do obserwacji nieba.</p>
+      <p>Czerwień to jednak nie czary. Ten sam poradnik BAA ostrzega, że zbyt jasne czerwone światło też psuje adaptację do ciemności. Zasada brzmi więc: światło czerwone i przyćmione. Laptop na zwykłej jasności to jedna z najjaśniejszych rzeczy na miejscu obserwacji, czerwony czy nie, i osoby obserwujące obok też to zauważą.</p>
+
+      <h2>Na Macu: Filtry barwne</h2>
+      <ol class="steps">
+        <li><b>Otwórz Filtry barwne</b><span>Wybierz <b>menu Apple → Ustawienia systemowe → Dostępność → Ekran</b> i przewiń do <b>Filtry barwne</b>.</span></li>
+        <li><b>Wybierz czerwień</b><span>Włącz <b>Filtry barwne</b>, jako typ filtra wybierz <b>Tinta barwna</b>, kliknij pole koloru <b>Tinta</b> i wybierz czerwony.</span></li>
+        <li><b>Ustaw mocno</b><span>Przeciągnij suwak <b>Intensywność</b> do samego końca.</span></li>
+        <li><b>Najniższa jasność</b><span>Naciskaj klawisz zmniejszania jasności, aż przestanie działać, i wyłącz <b>Dostosowuj jasność automatycznie</b> w <b>Ustawienia systemowe → Wyświetlacze</b>.</span></li>
+        <li><b>Skrót na noc pod gwiazdami</b><span>W <b>Ustawienia systemowe → Dostępność → Skrót</b> zaznacz <b>Filtry barwne</b>. Od tej pory <b>Command-Option-F5</b> albo trzy szybkie naciśnięcia Touch ID włączają i wyłączają czerwień bez odchodzenia od teleskopu.</span></li>
+      </ol>
+      <p>To nic nie kosztuje i działa, ale ma swoje granice. Tinta to czerwona poświata na wszystkim, a nie sama czerwień, nie zejdzie poniżej najniższej jasności, a Touch Bar zostaje biały. Night Shift tu nie pomoże: jego najcieplejsze ustawienie to około 2700K, czyli ciepły pomarańcz.</p>
+
+      <h2>W Windows: brak czerwonego trybu</h2>
+      <p>Windows nie ma wbudowanego czerwonego ekranu. <b>Światło nocne</b> (<b>Ustawienia → System → Ekran → Światło nocne</b>) nawet na pełnej sile kończy się na ciepłym pomarańczu, a <b>Filtry kolorów</b> w <b>Ustawienia → Ułatwienia dostępu</b> mają skalę szarości i odwrócone kolory, ale nie czerwień. Co możesz zrobić za darmo:</p>
+      <ul>
+        <li><b>Użyj trybu nocnego w programie astronomicznym.</b> Stellarium ma na przykład tryb nocny, który barwi jego okno na czerwono. Działa jednak tylko w tym programie: inne okna i pasek zadań zostają jasne.</li>
+        <li><b>Przygaś wszystko.</b> Przeciągnij suwak <b>Jasność</b> w lewo w Szybkich ustawieniach (<b>Windows + A</b> w Windows 11) i wybierz <b>Ciemny</b> w <b>Ustawienia → Personalizacja → Kolory</b>.</li>
+        <li><b>Zajrzyj do panelu sterowania karty graficznej.</b> Niektóre pozwalają osobno przygasić każdy kanał koloru, co daje coś bliskiego czerwieni. Zależy to od karty i sterownika.</li>
+        <li><b>Załóż czerwoną folię</b> na ekran, o czym niżej.</li>
+      </ul>
+
+      <h2>Z Dozelight: Tylko czerwień, Dodatkowe przyciemnienie i Ciemnia</h2>
+      <p><a href="./">Dozelight</a> barwi na czerwono cały ekran, we wszystkich aplikacjach. Ustawienia, które liczą się przy teleskopie:</p>
+      <ul>
+        <li><b>Tylko czerwień.</b> Ostatni stopień suwaka ciepła, za 1000K. Niebieski i zielony są całkowicie wyłączone.</li>
+        <li><b>Dodatkowe przyciemnienie.</b> W Filtrach. Przyciemnia obraz aż do 20% jego światła, ponad najniższą jasność podświetlenia, więc ekran jest ciemniejszy, niż pozwala system.</li>
+        <li><b>Ciemnia.</b> Też w Filtrach. Odwraca kolory ekranu i zostawia tylko czerwień: czarne strony z czerwonym tekstem. Większość strony to tło, więc daje to dużo mniej światła niż czerwona strona z czarnym tekstem. Idealne do map nieba i dziennika obserwacji.</li>
+        <li><b>Wskaźnik.</b> Większy wskaźnik z głęboko czerwoną poświatą łatwo znaleźć w czerwieni.</li>
+        <li><b>Na Macu</b> Touch Bar też robi się czerwony, a podświetlenie klawiatury może się wyłączać przy najcieplejszych ustawieniach.</li>
+        <li><b>W Windows</b> wersja z Microsoft Store potrafi zabarwić na czerwono klawiaturę z Oświetleniem dynamicznym. <b>Odblokuj cieplejsze kolory</b> znosi limit Windows, który ogranicza, jak bardzo aplikacje mogą ocieplić ekran. HDR musi być wyłączony: gdy jest włączony, Windows ignoruje zmiany kolorów wprowadzane przez aplikacje.</li>
+      </ul>
+      <p>Dobre ustawienie do obserwacji: Tylko czerwień albo Ciemnia, najniższa jasność, a potem Dodatkowe przyciemnienie, aż ledwie da się wygodnie czytać.</p>
+
+      <h2>Czego nie zrobi żaden program</h2>
+      <p>Na ekranie LCD, a taki ma większość laptopów, czerń nie jest całkiem czarna: za każdym pikselem świeci podświetlenie, a program może zmienić tylko obraz przed nim. Tylko czerwień usuwa niebieski i zielony, Dodatkowe przyciemnienie przygasza resztę, ale słaba czerwona poświata zawsze zostaje. Ekrany OLED, w których czarne piksele się wyłączają, radzą sobie lepiej.</p>
+      <p>Przy poważnych obserwacjach, zwłaszcza na zlocie miłośników astronomii, najskuteczniejsza jest czerwona folia: arkusz ciemnoczerwonej folii albo pleksi przycięty na wymiar ekranu. Filtruje całe światło z ekranu, razem z poświatą podświetlenia, a BAA odradza korzystanie z komputera w ogóle, jeśli na ekranie nie ma czerwonego filtra. Program i folia dobrze się uzupełniają: z Tylko czerwienią i Dodatkowym przyciemnieniem pod folią ekran zostaje czytelny przy dużo mniejszej ilości światła.</p>
+
+      <h2>Pytania</h2>
+      <details>
+        <summary>Czy czerwony ekran całkowicie chroni widzenie nocne?</summary>
+        <p>Nie całkowicie. Czerwone światło jest najłagodniejsze dla oczu przyzwyczajonych do ciemności, ale jasny czerwony ekran wciąż na nie wpływa. Ustaw go tak ciemno, jak się da, żeby jeszcze wygodnie czytać, i używaj go tylko wtedy, gdy trzeba.</p>
+      </details>
+      <details>
+        <summary>Czy do astronomii wystarczy Night Shift albo Światło nocne?</summary>
+        <p>Oba kończą się na ciepłym pomarańczu, w którym wciąż jest sporo zieleni i trochę niebieskiego. Do obserwacji potrzebujesz samej czerwieni albo czerwonej folii.</p>
+      </details>
+      <details>
+        <summary>Dlaczego czerwony ekran wciąż świeci?</summary>
+        <p>Większość ekranów w laptopach to LCD, podświetlane od tyłu. Czarne piksele zatrzymują większość podświetlenia, ale nie całe. Dodatkowe przyciemnienie zmniejsza tę poświatę, a czerwona folia filtruje resztę.</p>
+      </details>
+      <details>
+        <summary>Czy Dozelight działa ze Stellarium i innymi planetariami?</summary>
+        <p>Tak. Dozelight barwi cały ekran, więc działa z każdą aplikacją, z trybem nocnym albo bez niego, i obejmuje też menu, okna dialogowe i pulpit.</p>
+      </details>
+      <details>
+        <summary>Czy zdjęcia nieba będą czerwone, gdy je obrabiam?</summary>
+        <p>W plikach nie. Dozelight działa przez tablice kolorów wyświetlacza, więc zrzuty ekranu i twoje zdjęcia zachowują prawdziwe kolory. Żeby ocenić kolory na ekranie, wstrzymaj go na godzinę albo dodaj program do obróbki do aplikacji bez ocieplenia.</p>
+      </details>
+
+      <h2>Źródła (po angielsku)</h2>
+      <ul>
+        <li>British Astronomical Association. <a href="https://britastro.org/section_information_/hints-and-tips-for-visual-observing">Hints and tips for visual observing</a>.</li>
+        <li>US National Park Service, Dinosaur National Monument. <a href="https://www.nps.gov/dino/planyourvisit/stargazing.htm">Stargazing</a>.</li>
+      </ul>
+      <p class="fineprint">Ten poradnik to ogólne informacje o komforcie obserwacji, a nie porada medyczna ani okulistyczna. Dozelight to narzędzie poprawiające komfort, a nie produkt medyczny.</p>
+
+      <div class="mac-cta">
+        <img src="../assets/icon-144.png" alt="" width="64" height="64">
+        <div>
+          <h2>Czerwony, przyćmiony ekran przy okularze.</h2>
+          <p>Tylko czerwień, Dodatkowe przyciemnienie i Ciemnia dla twojego laptopa z macOS lub Windows. Wypróbuj wszystkie funkcje za darmo przez 14 dni.</p>
+          <div class="hero-actions">
+            <a class="button" href="./">Dozelight na Maca</a>
+            <a class="button button-ghost" href="windows.html">Dozelight na Windows</a>
+          </div>
+        </div>
+      </div>
+      <p class="fineprint">Mac, macOS, Night Shift, Touch Bar i Touch ID są znakami towarowymi Apple Inc. Windows i Night Light (Światło nocne) są znakami towarowymi Microsoft Corporation. Dozelight nie jest powiązany z Apple, Microsoft ani z projektem Stellarium.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="../assets/icon-64.png" alt="" width="24" height="24"> Dozelight</div>
+    <p>© 2026 Dozelight. Stworzony dla nocnych marków.</p>
+    <p class="footer-links"><a href="./" data-choose="mac">Dozelight na Maca</a> · <a href="windows.html" data-choose="windows">Dozelight na Windows</a> · <a href="install.html">Instrukcja instalacji na Macu</a> · <a href="windows-install.html">Instrukcja instalacji na Windows</a> · <a href="changelog.html">Co nowego</a> · <a href="privacy.html">Prywatność</a> · <a href="terms.html">Regulamin</a> · <a href="refunds.html">Zwroty</a> · <a href="about.html">O twórcy</a> · <a href="mailto:dozelight@icloud.com">dozelight@icloud.com</a></p>
+    <p class="footer-links">Poradniki: <a href="screens-and-sleep.html">Ekrany a lepszy sen</a> · <a href="rest-your-eyes.html">Daj oczom odpocząć</a> · <a href="blue-light-filter.html">Filtr światła niebieskiego</a> · <a href="night-shift-warmer.html">Jak ocieplić Night Shift</a> · <a href="red-screen-mac.html">Czerwony ekran na Macu</a> · <a href="red-screen-windows.html">Czerwony ekran w Windows</a> · <a href="compare.html">Night Shift vs Światło nocne vs f.lux</a> · <a href="iphone.html">iPhone i iPad</a> · <a href="screen-darker.html">Ciemniej niż minimalna jasność</a> · <a href="red-screen-astronomy.html">Czerwony ekran do astronomii</a></p>
+  </footer>
+</body>
+</html>

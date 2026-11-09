@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script data-lang-redirect>
+    // Visitors who chose Polish, or whose browser asks for Polish first (with no choice yet), get the Polish page.
+    // Crawlers stay.
+    (function () {
+      var chosen = null, platform = null, lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      try { chosen = localStorage.getItem("lang"); platform = localStorage.getItem("platform"); } catch (e) {}
+      if ((chosen === "pl" || !chosen && /^pl\b/i.test(lang)) && !/bot|crawl|spider|slurp|bing|google|yandex|duckduck|baidu|facebookexternalhit|embedly|preview/i.test(navigator.userAgent)) {
+        var page = location.pathname.split("/").pop(), ua = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+        if ((page === "" || page === "index.html") && !platform && /Win/i.test(ua)) page = "windows.html";
+        location.replace("pl/" + page + location.search + location.hash);
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Red Screen for Astronomy: Night Vision Mode on a Laptop</title>
+  <meta name="description" content="How to turn a Mac or Windows laptop screen red for stargazing and keep your night vision: free settings, a red film, and a dim red screen with Dozelight.">
+  <meta name="theme-color" content="#0d0a0b">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dozelight">
+  <meta property="og:title" content="Red Screen for Astronomy: Night Vision Mode on a Laptop">
+  <meta property="og:description" content="How to turn a Mac or Windows laptop screen red for stargazing and keep your night vision: free settings, a red film, and a dim red screen with Dozelight.">
+  <meta property="og:url" content="https://dozelight.github.io/red-screen-astronomy.html">
+  <meta property="og:image" content="https://dozelight.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozelight: blue light blocker for your Mac">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="platform.js" defer></script>
+  <script data-goatcounter="https://dozelight.goatcounter.com/count" async src="count.js"></script>
+  <link rel="alternate" hreflang="en" href="https://dozelight.github.io/red-screen-astronomy.html">
+  <link rel="alternate" hreflang="pl" href="https://dozelight.github.io/pl/red-screen-astronomy.html">
+  <link rel="alternate" hreflang="x-default" href="https://dozelight.github.io/red-screen-astronomy.html">
+  <link rel="canonical" href="https://dozelight.github.io/red-screen-astronomy.html">
+  <script type="application/ld+json" data-schema>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://dozelight.github.io/red-screen-astronomy.html#article", "headline": "A red screen for astronomy on your laptop", "description": "How to turn a Mac or Windows laptop screen red for stargazing and keep your night vision: free settings, a red film, and a dim red screen with Dozelight.", "inLanguage": "en", "url": "https://dozelight.github.io/red-screen-astronomy.html", "mainEntityOfPage": "https://dozelight.github.io/red-screen-astronomy.html", "image": "https://dozelight.github.io/assets/og.jpg", "author": {"@type": "Person", "@id": "https://dozelight.github.io/about.html#artur", "name": "Artur Pereć", "url": "https://dozelight.github.io/about.html"}, "publisher": {"@type": "Organization", "@id": "https://dozelight.github.io/#organization", "name": "Dozelight", "url": "https://dozelight.github.io/", "logo": {"@type": "ImageObject", "url": "https://dozelight.github.io/assets/icon.png", "width": 512, "height": 512}}, "dateModified": "2026-11-09"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dozelight.github.io/"}, {"@type": "ListItem", "position": 2, "name": "A red screen for astronomy on your laptop", "item": "https://dozelight.github.io/red-screen-astronomy.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a red screen keep my night vision completely?", "acceptedAnswer": {"@type": "Answer", "text": "Not completely. Red light is the gentlest on dark-adapted eyes, but a bright red screen still affects them. Keep it as dim as you can read comfortably, and use it only when you need it."}}, {"@type": "Question", "name": "Can I use Night Shift or Night Light for astronomy?", "acceptedAnswer": {"@type": "Answer", "text": "They stop at a warm orange, which still has plenty of green and some blue. For observing you want red only, or a red film."}}, {"@type": "Question", "name": "Why does my screen still glow when it's red?", "acceptedAnswer": {"@type": "Answer", "text": "Most laptop screens are LCDs, lit from behind. Black pixels block most of the backlight, but not all of it. Extra Dim reduces the glow, and a red film filters what's left."}}, {"@type": "Question", "name": "Does Dozelight work with Stellarium and other planetarium apps?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Dozelight tints the whole screen, so it works with any app, with or without a night mode, and covers menus, dialogs and the desktop too."}}, {"@type": "Question", "name": "Will my astrophotos look red when I process them?", "acceptedAnswer": {"@type": "Answer", "text": "Not in the files. Dozelight works through the display's color tables, so screenshots and your images keep their true colors. To judge colors on screen, pause it for an hour, or add your editing app to the excluded apps."}}]}</script>
+</head>
+<body>
+  <header class="nav scrolled">
+    <a class="brand" href="./" aria-label="Dozelight home">
+      <img src="assets/icon-64.png" alt="" width="32" height="32">
+      <span>Dozelight</span>
+    </a>
+    <div class="platform-switch" role="group" aria-label="Platform">
+      <a href="./" data-choose="mac">macOS</a>
+      <a href="windows.html" data-choose="windows">Windows</a>
+    </div>
+    <nav class="nav-links" aria-label="Guides">
+      <a href="night-shift-warmer.html">Warmer Night Shift</a>
+      <a href="red-screen-windows.html">Red screen on Windows</a>
+      <a href="compare.html">Compare</a>
+    </nav>
+    <a class="lang-link" href="pl/red-screen-astronomy.html" hreflang="pl" data-lang="pl" title="Polski" aria-label="EN: switch to Polish"><svg viewBox="0 0 60 30" width="18" height="12" style="vertical-align: -1px; margin-right: 6px" aria-hidden="true"><clipPath id="flag-gb"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#flag-gb)" stroke="#c8102e" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></svg>EN</a>
+    <a class="button button-small" href="./#download">Download</a>
+  </header>
+
+  <main class="guide">
+    <header class="guide-head">
+      <p class="eyebrow">Guide for Mac and Windows</p>
+      <h1>A red screen for astronomy on your laptop.</h1>
+      <p class="answer">Astronomers use dim red light because it's the gentlest on dark-adapted eyes. On a Mac you can turn the screen red for free with <b>Color Filters</b> and a red <b>Color Tint</b>. Windows has no red setting of its own. On either one, <a href="./">Dozelight</a> switches blue and green off with <b>Red Only</b>, dims below the lowest brightness with <b>Extra Dim</b>, and turns pages black with red text with <b>Darkroom</b>. For serious observing, a red film over the screen is still the strongest option.</p>
+      <p class="fineprint">Updated 9 November 2026.</p>
+      <p class="fineprint byline">By <a href="about.html">Artur Pereć</a>, the developer of Dozelight.</p>
+    </header>
+
+    <section class="guide-more">
+      <h2>Why red, and why dim</h2>
+      <p>In the dark your eyes slowly become more sensitive, which is called dark adaptation. The British Astronomical Association says it can take 15 or 20 minutes or more, and that a look at a bright white light loses it in an instant. Red light is the gentlest on dark-adapted eyes, which is why observers use red torches, and the US National Park Service suggests a red mode in stargazing apps.</p>
+      <p>Red isn't magic, though. The same BAA guide warns that a red light that's too bright will still affect your dark adaptation. So the rule is red and dim. A laptop at normal brightness is one of the brightest things at an observing site, red or not, and the people observing next to you will notice it too.</p>
+
+      <h2>On a Mac: Color Filters</h2>
+      <ol class="steps">
+        <li><b>Open Color Filters</b><span>Choose <b>Apple menu → System Settings → Accessibility → Display</b> and scroll to <b>Color Filters</b>.</span></li>
+        <li><b>Choose red</b><span>Turn on <b>Color filters</b>, choose <b>Color Tint</b> as the filter type, click the <b>Tint</b> color well and pick red.</span></li>
+        <li><b>Make it strong</b><span>Drag <b>Intensity</b> all the way up.</span></li>
+        <li><b>Lowest brightness</b><span>Press the brightness-down key until it stops, and turn off <b>Automatically adjust brightness</b> in <b>System Settings → Displays</b>.</span></li>
+        <li><b>A shortcut for the field</b><span>In <b>System Settings → Accessibility → Shortcut</b>, tick <b>Color Filters</b>. Then <b>Option-Command-F5</b>, or three quick presses of Touch ID, switches the red on and off without leaving the telescope.</span></li>
+      </ol>
+      <p>It's free and it works, with limits. The tint is a red wash over everything rather than red only, it can't go darker than the lowest brightness, and the Touch Bar stays white. Night Shift doesn't help here: its warmest setting is about 2700K, a warm orange.</p>
+
+      <h2>On Windows: no red setting</h2>
+      <p>Windows has no built-in red screen. <b>Night Light</b> (<b>Settings → System → Display → Night light</b>) stops at a warm orange even at full strength, and the <b>Color filters</b> in <b>Settings → Accessibility</b> offer grayscale and inverted colors, but no red. What you can do for free:</p>
+      <ul>
+        <li><b>Use your astronomy app's night mode.</b> Stellarium, for example, has a Night Mode that turns its display red. It covers only that app: other windows and the taskbar stay bright.</li>
+        <li><b>Turn everything down.</b> Drag <b>Brightness</b> to the left in Quick Settings (<b>Windows key + A</b> on Windows 11) and choose <b>Dark</b> in <b>Settings → Personalization → Colors</b>.</li>
+        <li><b>Check your graphics control panel.</b> Some let you turn color channels down one by one, which can get close to red. It depends on the card and driver.</li>
+        <li><b>Fit a red film</b> over the screen, as described below.</li>
+      </ul>
+
+      <h2>With Dozelight: Red Only, Extra Dim and Darkroom</h2>
+      <p><a href="./">Dozelight</a> turns the whole screen red, in every app. The settings that matter at the telescope:</p>
+      <ul>
+        <li><b>Red Only.</b> The last step of the warmth slider, after 1000K. Blue and green are switched off completely.</li>
+        <li><b>Extra Dim.</b> In Filters. It dims the picture down to 20% of its light, on top of the lowest backlight brightness, so the screen goes darker than the system allows.</li>
+        <li><b>Darkroom.</b> Also in Filters. It inverts the screen and keeps only red: black pages with red text. Most of a page is background, so this gives off far less light than a red page with black text. Ideal for star charts and observing logs.</li>
+        <li><b>Pointer.</b> A larger pointer with a deep red halo, easy to find in the red.</li>
+        <li><b>On a Mac,</b> the Touch Bar turns red too, and the keyboard backlight can switch off at the warmest settings.</li>
+        <li><b>On Windows,</b> the Microsoft Store version can turn a Dynamic Lighting keyboard red. <b>Unlock Warmer Colors</b> lifts the Windows limit on how warm apps can make the screen. HDR has to be off: with HDR on, Windows ignores color changes from apps.</li>
+      </ul>
+      <p>A good observing setup: Red Only or Darkroom, the lowest brightness, then Extra Dim until you can just read comfortably.</p>
+
+      <h2>What software can't do</h2>
+      <p>On an LCD screen, which most laptops have, black isn't fully black: the backlight glows behind every pixel, and software can only change the picture in front of it. Red Only removes blue and green, and Extra Dim takes the rest down, but a faint red glow always remains. OLED screens, whose black pixels switch off, do better.</p>
+      <p>For serious observing, especially at a star party, a red film is the strongest option: a sheet of deep red film or acrylic cut to cover the screen. It filters all the light the screen gives off, backlight glow included, and the BAA advises against using a computer at all unless a red filter is fitted to the screen. Software and film work well together: with Red Only and Extra Dim behind the film, the screen stays readable at much less light.</p>
+
+      <h2>Questions</h2>
+      <details>
+        <summary>Does a red screen keep my night vision completely?</summary>
+        <p>Not completely. Red light is the gentlest on dark-adapted eyes, but a bright red screen still affects them. Keep it as dim as you can read comfortably, and use it only when you need it.</p>
+      </details>
+      <details>
+        <summary>Can I use Night Shift or Night Light for astronomy?</summary>
+        <p>They stop at a warm orange, which still has plenty of green and some blue. For observing you want red only, or a red film.</p>
+      </details>
+      <details>
+        <summary>Why does my screen still glow when it's red?</summary>
+        <p>Most laptop screens are LCDs, lit from behind. Black pixels block most of the backlight, but not all of it. Extra Dim reduces the glow, and a red film filters what's left.</p>
+      </details>
+      <details>
+        <summary>Does Dozelight work with Stellarium and other planetarium apps?</summary>
+        <p>Yes. Dozelight tints the whole screen, so it works with any app, with or without a night mode, and covers menus, dialogs and the desktop too.</p>
+      </details>
+      <details>
+        <summary>Will my astrophotos look red when I process them?</summary>
+        <p>Not in the files. Dozelight works through the display's color tables, so screenshots and your images keep their true colors. To judge colors on screen, pause it for an hour, or add your editing app to the excluded apps.</p>
+      </details>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>British Astronomical Association. <a href="https://britastro.org/section_information_/hints-and-tips-for-visual-observing">Hints and tips for visual observing</a>.</li>
+        <li>US National Park Service, Dinosaur National Monument. <a href="https://www.nps.gov/dino/planyourvisit/stargazing.htm">Stargazing</a>.</li>
+      </ul>
+      <p class="fineprint">This guide is general information about observing comfort, not medical or eye-care advice. Dozelight is a comfort tool, not a medical product.</p>
+
+      <div class="mac-cta">
+        <img src="assets/icon-144.png" alt="" width="64" height="64">
+        <div>
+          <h2>Red, dim and ready for the eyepiece.</h2>
+          <p>Red Only, Extra Dim and Darkroom for your Mac or Windows laptop. Try every feature free for 14 days.</p>
+          <div class="hero-actions">
+            <a class="button" href="./">Dozelight for Mac</a>
+            <a class="button button-ghost" href="windows.html">Dozelight for Windows</a>
+          </div>
+        </div>
+      </div>
+      <p class="fineprint">Mac, macOS, Night Shift, Touch Bar and Touch ID are trademarks of Apple Inc. Windows and Night Light are trademarks of Microsoft Corporation. Dozelight is not affiliated with Apple, Microsoft or the Stellarium project.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="assets/icon-64.png" alt="" width="24" height="24"> Dozelight</div>
+    <p>© 2026 Dozelight. Made for late nights.</p>
+    <p class="footer-links"><a href="./" data-choose="mac">Dozelight for Mac</a> · <a href="windows.html" data-choose="windows">Dozelight for Windows</a> · <a href="install.html">Mac install guide</a> · <a href="windows-install.html">Windows install guide</a> · <a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refunds.html">Refunds</a> · <a href="about.html">About</a> · <a href="mailto:dozelight@icloud.com">dozelight@icloud.com</a></p>
+    <p class="footer-links">Guides: <a href="screens-and-sleep.html">Screens and better sleep</a> · <a href="rest-your-eyes.html">Rest your eyes</a> · <a href="blue-light-filter.html">Blue light filter</a> · <a href="night-shift-warmer.html">Make Night Shift warmer</a> · <a href="red-screen-mac.html">Red screen on Mac</a> · <a href="red-screen-windows.html">Red screen on Windows</a> · <a href="compare.html">Night Shift vs Night Light vs f.lux</a> · <a href="iphone.html">iPhone &amp; iPad</a> · <a href="screen-darker.html">Darker than the lowest brightness</a> · <a href="red-screen-astronomy.html">Red screen for astronomy</a></p>
+  </footer>
+</body>
+</html>

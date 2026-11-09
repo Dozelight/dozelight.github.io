@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ekran ciemniejszy niż minimalna jasność: jak przyciemnić</title>
+  <meta name="description" content="Ekran za jasny nawet na minimum? Darmowe sposoby na Macu i w Windows oraz jak zejść poniżej najniższej jasności dzięki Dodatkowemu przyciemnieniu.">
+  <meta name="theme-color" content="#0d0a0b">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dozelight">
+  <meta property="og:title" content="Ekran ciemniejszy niż minimalna jasność: jak przyciemnić">
+  <meta property="og:description" content="Ekran za jasny nawet na minimum? Darmowe sposoby na Macu i w Windows oraz jak zejść poniżej najniższej jasności dzięki Dodatkowemu przyciemnieniu.">
+  <meta property="og:url" content="https://dozelight.github.io/pl/screen-darker.html">
+  <meta property="og:image" content="https://dozelight.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozelight: bloker światła niebieskiego na Maca">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="preload" href="../assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Fraunces-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/Inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../platform.js" defer></script>
+  <script data-goatcounter="https://dozelight.goatcounter.com/count" async src="../count.js"></script>
+  <link rel="alternate" hreflang="en" href="https://dozelight.github.io/screen-darker.html">
+  <link rel="alternate" hreflang="pl" href="https://dozelight.github.io/pl/screen-darker.html">
+  <link rel="alternate" hreflang="x-default" href="https://dozelight.github.io/screen-darker.html">
+  <link rel="canonical" href="https://dozelight.github.io/pl/screen-darker.html">
+  <script type="application/ld+json" data-schema>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://dozelight.github.io/pl/screen-darker.html#article", "headline": "Jak przyciemnić ekran bardziej niż na minimum", "description": "Ekran za jasny nawet na minimum? Darmowe sposoby na Macu i w Windows oraz jak zejść poniżej najniższej jasności dzięki Dodatkowemu przyciemnieniu.", "inLanguage": "pl", "url": "https://dozelight.github.io/pl/screen-darker.html", "mainEntityOfPage": "https://dozelight.github.io/pl/screen-darker.html", "image": "https://dozelight.github.io/assets/og.jpg", "author": {"@type": "Person", "@id": "https://dozelight.github.io/about.html#artur", "name": "Artur Pereć", "url": "https://dozelight.github.io/about.html"}, "publisher": {"@type": "Organization", "@id": "https://dozelight.github.io/#organization", "name": "Dozelight", "url": "https://dozelight.github.io/", "logo": {"@type": "ImageObject", "url": "https://dozelight.github.io/assets/icon.png", "width": 512, "height": 512}}, "dateModified": "2026-11-09"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://dozelight.github.io/pl/"}, {"@type": "ListItem", "position": 2, "name": "Jak przyciemnić ekran bardziej niż na minimum", "item": "https://dozelight.github.io/pl/screen-darker.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Dlaczego ekran jest za jasny nawet na najniższym ustawieniu?", "acceptedAnswer": {"@type": "Answer", "text": "Najniższy stopień ustala producent, tak żeby ekran był czytelny w oświetlonym pokoju. W ciemności, gdy oczy już do niej przywykły, to wciąż może być jasno. Żeby zejść niżej, trzeba przyciemnić sam obraz programowo, i to właśnie robi Dodatkowe przyciemnienie."}}, {"@type": "Question", "name": "Czy Mac ma opcję Zmniejsz punkt bieli, jak iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Zmniejsz punkt bieli to ustawienie z iPhone’a i iPada. Na Macu w Dostępności są Filtry barwne i Kontrast wyświetlacza, ale nic, co przyciemniłoby ekran poniżej najniższej jasności."}}, {"@type": "Question", "name": "Czy da się przyciemnić ekran bez zmiany kolorów?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. Dodatkowe przyciemnienie działa samo, bez ocieplenia, o każdej porze dnia. Kolory zostają takie same, a cały obraz po prostu robi się ciemniejszy."}}, {"@type": "Question", "name": "Czy programowe przyciemnianie szkodzi ekranowi?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Dodatkowe przyciemnienie zmienia kolory wysyłane do ekranu, tak jak robią to Night Shift i Światło nocne. Nic nie zapisuje się w wyświetlaczu, a gdy wyłączysz Dozelight, ekran od razu wraca do normy."}}, {"@type": "Question", "name": "Czy zrzuty ekranu wyjdą ciemne?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. Dozelight przyciemnia przez tablice kolorów wyświetlacza, w drodze do ekranu, więc zrzuty ekranu, nagrania i udostępniany ekran zachowują normalne kolory i jasność."}}, {"@type": "Question", "name": "Dlaczego przy włączonym HDR ekran w Windows się nie zmienia?", "acceptedAnswer": {"@type": "Answer", "text": "Gdy HDR jest włączony, Windows ignoruje zmiany kolorów wprowadzane przez aplikacje. Na czas korzystania z Dodatkowego przyciemnienia albo ocieplenia wyłącz HDR w Ustawienia → System → Ekran."}}]}</script>
+</head>
+<body>
+  <header class="nav scrolled">
+    <a class="brand" href="./" aria-label="Dozelight – strona główna">
+      <img src="../assets/icon-64.png" alt="" width="32" height="32">
+      <span>Dozelight</span>
+    </a>
+    <div class="platform-switch" role="group" aria-label="Platforma">
+      <a href="./" data-choose="mac">macOS</a>
+      <a href="windows.html" data-choose="windows">Windows</a>
+    </div>
+    <nav class="nav-links" aria-label="Poradniki">
+      <a href="night-shift-warmer.html">Cieplejszy Night Shift</a>
+      <a href="red-screen-windows.html">Czerwony ekran w Windows</a>
+      <a href="compare.html">Porównanie</a>
+    </nav>
+    <a class="lang-link" href="../screen-darker.html" hreflang="en" data-lang="en" title="English" aria-label="PL: przełącz na angielski"><svg viewBox="0 0 16 10" width="18" height="12" style="vertical-align: -1px; margin-right: 6px" aria-hidden="true"><rect width="16" height="5" fill="#fff"/><rect y="5" width="16" height="5" fill="#dc143c"/></svg>PL</a>
+    <a class="button button-small" href="./#download">Pobierz</a>
+  </header>
+
+  <main class="guide">
+    <header class="guide-head">
+      <p class="eyebrow">Poradnik dla Maca i Windows</p>
+      <h1>Jak przyciemnić ekran bardziej niż na minimum.</h1>
+      <p class="answer">Suwak jasności kończy się na najniższym poziomie, na jaki pozwala podświetlenie ekranu, a ani macOS, ani Windows nie ma ustawienia, które zeszłoby niżej. Za darmo da się zyskać trochę więcej: wyłącz automatyczną jasność, przełącz system na tryb ciemny, a na Macu włącz czerwoną <b>Tintę barwną</b>, która daje mniej światła niż biel. Jeśli chcesz, żeby ekran był naprawdę ciemniejszy niż minimalna jasność, użyj aplikacji, która przyciemnia sam obraz, takiej jak <a href="./">Dozelight</a>. Jej suwak <b>Dodatkowe przyciemnienie</b> zostawia tylko 20% światła, i to ponad najniższą jasność.</p>
+      <p class="fineprint">Zaktualizowano 9 listopada 2026.</p>
+      <p class="fineprint byline">Autor: <a href="about.html">Artur Pereć</a>, twórca Dozelight.</p>
+    </header>
+
+    <section class="guide-more">
+      <h2>Dlaczego minimum to wciąż za jasno</h2>
+      <p>Suwak jasności steruje podświetleniem, czyli światłem za obrazem. Każdy ekran ma najniższy poziom, na jaki pozwala producent, dobrany tak, żeby dało się coś przeczytać w oświetlonym pokoju, i tam suwak się zatrzymuje. W ciemnej sypialni albo gdy oczy przywykną już do ciemności, ten poziom potrafi świecić jak lampka. Białe strony tylko to pogarszają, bo większość światła z ekranu pochodzi z białego tła, a nie z tekstu.</p>
+
+      <h2>Darmowe sposoby na Macu</h2>
+      <ol class="steps">
+        <li><b>Zejdź na najniższy stopień</b><span>Naciskaj klawisz zmniejszania jasności, aż przestanie działać, albo przeciągnij suwak <b>Jasność</b> w <b>Ustawienia systemowe → Wyświetlacze</b> do końca w lewo.</span></li>
+        <li><b>Niech tak zostanie</b><span>Na tej samej stronie wyłącz <b>Dostosowuj jasność automatycznie</b>, żeby Mac sam jej nie podnosił. Ta opcja jest tylko na Macach z czujnikiem światła.</span></li>
+        <li><b>Włącz tryb ciemny</b><span>Wybierz <b>Ustawienia systemowe → Wygląd → Ciemny</b>. Aplikacje, które za nim podążają, zamieniają białe tło na ciemne, a to zabiera większość światła.</span></li>
+        <li><b>Dodaj czerwoną tintę</b><span>Otwórz <b>Ustawienia systemowe → Dostępność → Ekran</b> i przewiń do <b>Filtry barwne</b>. Włącz <b>Filtry barwne</b>, jako typ filtra wybierz <b>Tinta barwna</b>, kliknij pole koloru <b>Tinta</b>, wybierz czerwony i zwiększ <b>Intensywność</b>. Czerwony ekran przy tej samej jasności daje mniej światła niż biały.</span></li>
+        <li><b>Przełączaj szybko</b><span>W <b>Ustawienia systemowe → Dostępność → Skrót</b> zaznacz <b>Filtry barwne</b>. Od tej pory <b>Command-Option-F5</b> albo trzy szybkie naciśnięcia Touch ID włączają je i wyłączają.</span></li>
+      </ol>
+      <p>Dalej macOS już nie sięga. Nie ma ustawienia, które przyciemniłoby obraz poniżej najniższej jasności. Opcji Zmniejsz punkt bieli, która robi to na iPhonie i iPadzie, na Macu nie ma. Jeśli masz też iPhone’a, zajrzyj do naszego <a href="iphone.html">poradnika o czerwonym, mocno przyciemnionym ekranie na iPhonie i iPadzie</a>.</p>
+
+      <h2>Darmowe sposoby w Windows</h2>
+      <ol class="steps">
+        <li><b>Zejdź na najniższy stopień</b><span>Przeciągnij suwak <b>Jasność</b> do końca w lewo w Szybkich ustawieniach (<b>Windows + A</b> w Windows 11) albo w <b>Ustawienia → System → Ekran</b>.</span></li>
+        <li><b>Nie ma suwaka? Użyj monitora</b><span>Jeśli suwaka jasności nie ma, najpewniej korzystasz z zewnętrznego monitora. Przyciskami na monitorze otwórz jego własne menu i tam zmniejsz jasność. Wiele monitorów pozwala też obniżyć kontrast, co jeszcze trochę przygasza biel.</span></li>
+        <li><b>Włącz tryb ciemny</b><span>Otwórz <b>Ustawienia → Personalizacja → Kolory</b> i wybierz <b>Ciemny</b>, żeby aplikacje, które za nim podążają, porzuciły białe tło.</span></li>
+      </ol>
+      <p>Windows również nie ma ustawienia poniżej najniższej jasności. <b>Światło nocne</b> ociepla ekran do ciepłego pomarańczu, ale nie jest ściemniaczem. <b>Filtry kolorów</b> w <b>Ustawienia → Ułatwienia dostępu</b> mają skalę szarości i odwrócone kolory. Odwrócone kolory zmieniają białe strony w czarne, ale zdjęcia i filmy zamieniają w negatywy.</p>
+
+      <h2>Poniżej minimum z Dodatkowym przyciemnieniem</h2>
+      <p><a href="./">Dozelight</a> dodaje to, czego brakuje w systemach. <b>Dodatkowe przyciemnienie</b> znajdziesz w menu <b>Filtry</b> na Macu i na stronie <b>Filtry</b> w Windows. To suwak, który przyciemnia sam obraz, aż do 20% jego światła, ponad najniższą jasność podświetlenia, więc ekran robi się ciemniejszy niż systemowe minimum. Ustaw jasność na najniższy stopień, a potem przesuwaj Dodatkowe przyciemnienie, aż będzie dość ciemno.</p>
+      <ul>
+        <li><b>Samo albo z ociepleniem.</b> Dodatkowe przyciemnienie nie potrzebuje ocieplenia i działa o każdej porze dnia. Łączy się też z każdym ciepłem, od 6500K do 1000K, oraz z trybem <b>Tylko czerwień</b>, ostatnim stopniem suwaka, w którym niebieski i zielony są całkowicie wyłączone.</li>
+        <li><b>Zwykłe zrzuty ekranu.</b> Dodatkowe przyciemnienie działa przez tablice kolorów wyświetlacza, więc zrzuty ekranu, nagrania i udostępniany ekran zachowują normalne kolory.</li>
+        <li><b>Jeszcze mniej światła z Ciemnią.</b> Filtr <b>Ciemnia</b> odwraca kolory ekranu i zostawia tylko czerwień: czarne strony z czerwonym tekstem.</li>
+        <li><b>Wskaźnik, który łatwo znaleźć.</b> Na bardzo ciemnym ekranie strzałka łatwo ginie. Włącz większy wskaźnik z głęboko czerwoną poświatą.</li>
+        <li><b>Wstrzymaj</b> na godzinę albo do rana, gdy potrzebujesz pełnej jasności.</li>
+      </ul>
+      <div class="table-wrap">
+        <table class="compare wide">
+          <thead><tr><th scope="col"></th><th scope="col">Ustawienia macOS</th><th scope="col">Ustawienia Windows</th><th scope="col">Dozelight</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Ciemniej niż najniższa jasność</th><td class="no">Nie</td><td class="no">Nie</td><td class="yes">Tak, do 20% światła</td></tr>
+            <tr><th scope="row">Cieplej albo na czerwono</th><td>Tinta barwna, włączana ręcznie</td><td>Światło nocne, ciepły pomarańcz</td><td class="yes">Od 6500K do 1000K, potem Tylko czerwień</td></tr>
+            <tr><th scope="row">Czarne strony z czerwonym tekstem</th><td class="no">Nie</td><td class="no">Nie</td><td class="yes">Filtr Ciemnia</td></tr>
+            <tr><th scope="row">Cena</th><td>Za darmo, w systemie</td><td>Za darmo, w systemie</td><td>39,99 zł jednorazowo, 14-dniowy okres próbny</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Dozelight działa na macOS 13 Ventura lub nowszym, na Macach z Apple silicon i Intel, oraz w Windows 10 i 11. Jedna licencja obejmuje maksymalnie 3 komputery – Mac lub Windows. Jeśli oczy są też zmęczone, przeczytaj, <a href="rest-your-eyes.html">jak dać oczom odpocząć</a>.</p>
+
+      <h2>Pytania</h2>
+      <details>
+        <summary>Dlaczego ekran jest za jasny nawet na najniższym ustawieniu?</summary>
+        <p>Najniższy stopień ustala producent, tak żeby ekran był czytelny w oświetlonym pokoju. W ciemności, gdy oczy już do niej przywykły, to wciąż może być jasno. Żeby zejść niżej, trzeba przyciemnić sam obraz programowo, i to właśnie robi Dodatkowe przyciemnienie.</p>
+      </details>
+      <details>
+        <summary>Czy Mac ma opcję Zmniejsz punkt bieli, jak iPhone?</summary>
+        <p>Nie. Zmniejsz punkt bieli to ustawienie z iPhone’a i iPada. Na Macu w Dostępności są Filtry barwne i Kontrast wyświetlacza, ale nic, co przyciemniłoby ekran poniżej najniższej jasności.</p>
+      </details>
+      <details>
+        <summary>Czy da się przyciemnić ekran bez zmiany kolorów?</summary>
+        <p>Tak. Dodatkowe przyciemnienie działa samo, bez ocieplenia, o każdej porze dnia. Kolory zostają takie same, a cały obraz po prostu robi się ciemniejszy.</p>
+      </details>
+      <details>
+        <summary>Czy programowe przyciemnianie szkodzi ekranowi?</summary>
+        <p>Nie. Dodatkowe przyciemnienie zmienia kolory wysyłane do ekranu, tak jak robią to Night Shift i Światło nocne. Nic nie zapisuje się w wyświetlaczu, a gdy wyłączysz Dozelight, ekran od razu wraca do normy.</p>
+      </details>
+      <details>
+        <summary>Czy zrzuty ekranu wyjdą ciemne?</summary>
+        <p>Nie. Dozelight przyciemnia przez tablice kolorów wyświetlacza, w drodze do ekranu, więc zrzuty ekranu, nagrania i udostępniany ekran zachowują normalne kolory i jasność.</p>
+      </details>
+      <details>
+        <summary>Dlaczego przy włączonym HDR ekran w Windows się nie zmienia?</summary>
+        <p>Gdy HDR jest włączony, Windows ignoruje zmiany kolorów wprowadzane przez aplikacje. Na czas korzystania z Dodatkowego przyciemnienia albo ocieplenia wyłącz HDR w <b>Ustawienia → System → Ekran</b>.</p>
+      </details>
+
+      <h2>Źródła</h2>
+      <ul>
+        <li>Wsparcie Apple. <a href="https://support.apple.com/pl-pl/guide/mac-help/mchlp2704/mac">Zmienianie jasności wyświetlacza Maca</a>.</li>
+        <li>Wsparcie Apple. <a href="https://support.apple.com/pl-pl/guide/mac-help/unac089/mac">Zmienianie ustawień dotyczących funkcji dostępności w panelu Ekran na Macu</a>.</li>
+        <li>Wsparcie Apple. <a href="https://support.apple.com/pl-pl/guide/mac-help/mchlp2975/mac">Szybkie włączanie lub wyłączanie funkcji dostępności na Macu</a>.</li>
+      </ul>
+
+      <div class="mac-cta">
+        <img src="../assets/icon-144.png" alt="" width="64" height="64">
+        <div>
+          <h2>Ciemniej niż najniższa jasność.</h2>
+          <p>Dodatkowe przyciemnienie, Tylko czerwień i Ciemnia, na Macu i w Windows. Wypróbuj wszystkie funkcje za darmo przez 14 dni.</p>
+          <div class="hero-actions">
+            <a class="button" href="./">Dozelight na Maca</a>
+            <a class="button button-ghost" href="windows.html">Dozelight na Windows</a>
+          </div>
+        </div>
+      </div>
+      <p class="fineprint">Mac, macOS, iPhone, iPad i Touch ID są znakami towarowymi Apple Inc. Windows i Night Light (Światło nocne) są znakami towarowymi Microsoft Corporation. Dozelight nie jest powiązany z Apple ani z Microsoft.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="../assets/icon-64.png" alt="" width="24" height="24"> Dozelight</div>
+    <p>© 2026 Dozelight. Stworzony dla nocnych marków.</p>
+    <p class="footer-links"><a href="./" data-choose="mac">Dozelight na Maca</a> · <a href="windows.html" data-choose="windows">Dozelight na Windows</a> · <a href="install.html">Instrukcja instalacji na Macu</a> · <a href="windows-install.html">Instrukcja instalacji na Windows</a> · <a href="changelog.html">Co nowego</a> · <a href="privacy.html">Prywatność</a> · <a href="terms.html">Regulamin</a> · <a href="refunds.html">Zwroty</a> · <a href="about.html">O twórcy</a> · <a href="mailto:dozelight@icloud.com">dozelight@icloud.com</a></p>
+    <p class="footer-links">Poradniki: <a href="screens-and-sleep.html">Ekrany a lepszy sen</a> · <a href="rest-your-eyes.html">Daj oczom odpocząć</a> · <a href="blue-light-filter.html">Filtr światła niebieskiego</a> · <a href="night-shift-warmer.html">Jak ocieplić Night Shift</a> · <a href="red-screen-mac.html">Czerwony ekran na Macu</a> · <a href="red-screen-windows.html">Czerwony ekran w Windows</a> · <a href="compare.html">Night Shift vs Światło nocne vs f.lux</a> · <a href="iphone.html">iPhone i iPad</a> · <a href="screen-darker.html">Ciemniej niż minimalna jasność</a> · <a href="red-screen-astronomy.html">Czerwony ekran do astronomii</a></p>
+  </footer>
+</body>
+</html>

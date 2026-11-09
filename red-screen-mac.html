@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script data-lang-redirect>
+    // Visitors who chose Polish, or whose browser asks for Polish first (with no choice yet), get the Polish page.
+    // Crawlers stay.
+    (function () {
+      var chosen = null, platform = null, lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+      try { chosen = localStorage.getItem("lang"); platform = localStorage.getItem("platform"); } catch (e) {}
+      if ((chosen === "pl" || !chosen && /^pl\b/i.test(lang)) && !/bot|crawl|spider|slurp|bing|google|yandex|duckduck|baidu|facebookexternalhit|embedly|preview/i.test(navigator.userAgent)) {
+        var page = location.pathname.split("/").pop(), ua = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+        if ((page === "" || page === "index.html") && !platform && /Win/i.test(ua)) page = "windows.html";
+        location.replace("pl/" + page + location.search + location.hash);
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>How to make your Mac screen red at night: red light filter</title>
+  <meta name="description" content="Night Shift stops at a warm orange. How to turn your Mac screen red for free with Color Filters, and get pure red that follows your bedtime with Dozelight.">
+  <meta name="theme-color" content="#0d0a0b">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dozelight">
+  <meta property="og:title" content="How to make your Mac screen red at night: red light filter">
+  <meta property="og:description" content="Night Shift stops at a warm orange. How to turn your Mac screen red for free with Color Filters, and get pure red that follows your bedtime with Dozelight.">
+  <meta property="og:url" content="https://dozelight.github.io/red-screen-mac.html">
+  <meta property="og:image" content="https://dozelight.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dozelight: blue light blocker for your Mac">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="platform.js" defer></script>
+  <script data-goatcounter="https://dozelight.goatcounter.com/count" async src="count.js"></script>
+  <link rel="alternate" hreflang="en" href="https://dozelight.github.io/red-screen-mac.html">
+  <link rel="alternate" hreflang="pl" href="https://dozelight.github.io/pl/red-screen-mac.html">
+  <link rel="alternate" hreflang="x-default" href="https://dozelight.github.io/red-screen-mac.html">
+  <link rel="canonical" href="https://dozelight.github.io/red-screen-mac.html">
+  <script type="application/ld+json" data-schema>{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://dozelight.github.io/red-screen-mac.html#article", "headline": "How to make your Mac screen red at night", "description": "Night Shift stops at a warm orange. How to turn your Mac screen red for free with Color Filters, and get pure red that follows your bedtime with Dozelight.", "inLanguage": "en", "url": "https://dozelight.github.io/red-screen-mac.html", "mainEntityOfPage": "https://dozelight.github.io/red-screen-mac.html", "image": "https://dozelight.github.io/assets/og.jpg", "author": {"@type": "Person", "@id": "https://dozelight.github.io/about.html#artur", "name": "Artur Pereć", "url": "https://dozelight.github.io/about.html"}, "publisher": {"@type": "Organization", "@id": "https://dozelight.github.io/#organization", "name": "Dozelight", "url": "https://dozelight.github.io/", "logo": {"@type": "ImageObject", "url": "https://dozelight.github.io/assets/icon.png", "width": 512, "height": 512}}, "dateModified": "2026-11-09"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dozelight.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to make your Mac screen red at night", "item": "https://dozelight.github.io/red-screen-mac.html"}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can Night Shift turn the screen red?", "acceptedAnswer": {"@type": "Answer", "text": "No. More Warm, about 2700K, is the end of the Night Shift slider, and it still keeps a lot of green. Red takes Color Filters or a separate app like Dozelight."}}, {"@type": "Question", "name": "How do I turn the red screen off?", "acceptedAnswer": {"@type": "Answer", "text": "If you used Color Filters, switch off Color filters in System Settings → Accessibility → Display, or use your shortcut again. If the red came on by itself, three quick presses of Touch ID may have switched it. With Dozelight, click its menu bar icon and switch it off, or press ⌃⌥⌘D."}}, {"@type": "Question", "name": "Is red light better at night?", "acceptedAnswer": {"@type": "Answer", "text": "Research suggests that the blue part of light has the strongest effect on melatonin, the hormone that helps you fall asleep, and red light the weakest. That's why the warmest settings keep only red. Dozelight and Night Shift are comfort tools, not medical products."}}, {"@type": "Question", "name": "Does the red tint show up in screenshots?", "acceptedAnswer": {"@type": "Answer", "text": "Not with Dozelight. It changes the colors on the way to the display, so screenshots, recordings and screen sharing keep their true colors."}}, {"@type": "Question", "name": "Does it work on an external display?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With more than one screen, you choose which ones Dozelight tints, so a color-critical monitor can stay neutral while the rest turn red."}}, {"@type": "Question", "name": "Is there something similar for Windows and iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. See how to make your screen red at night on Windows, and our guide to a red screen at night on iPhone and iPad."}}]}</script>
+</head>
+<body>
+  <header class="nav scrolled">
+    <a class="brand" href="./" aria-label="Dozelight home">
+      <img src="assets/icon-64.png" alt="" width="32" height="32">
+      <span>Dozelight</span>
+    </a>
+    <div class="platform-switch" role="group" aria-label="Platform">
+      <a href="./" data-choose="mac">macOS</a>
+      <a href="windows.html" data-choose="windows">Windows</a>
+    </div>
+    <nav class="nav-links" aria-label="Guides">
+      <a href="night-shift-warmer.html">Warmer Night Shift</a>
+      <a href="red-screen-windows.html">Red screen on Windows</a>
+      <a href="compare.html">Compare</a>
+    </nav>
+    <a class="lang-link" href="pl/red-screen-mac.html" hreflang="pl" data-lang="pl" title="Polski" aria-label="EN: switch to Polish"><svg viewBox="0 0 60 30" width="18" height="12" style="vertical-align: -1px; margin-right: 6px" aria-hidden="true"><clipPath id="flag-gb"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#flag-gb)" stroke="#c8102e" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></svg>EN</a>
+    <a class="button button-small" href="./#download">Dozelight for Mac</a>
+  </header>
+
+  <main class="guide">
+    <header class="guide-head">
+      <p class="eyebrow">Guide for Mac</p>
+      <h1>How to make your Mac screen red at night.</h1>
+      <p class="answer">Night Shift can't do it: its warmest setting, <b>More Warm</b>, is about 2700K, a warm orange. For a free red screen, open <b>System Settings → Accessibility → Display → Color Filters</b>, choose <b>Color Tint</b> and pick red. For pure red, with blue and green switched off completely and a schedule around your bedtime, use an app like <a href="./">Dozelight</a> and choose <b>Red Only</b> in its menu.</p>
+      <p class="fineprint">Updated 9 November 2026.</p>
+      <p class="fineprint byline">By <a href="about.html">Artur Pereć</a>, the developer of Dozelight.</p>
+    </header>
+
+    <section class="guide-more">
+      <h2>Turn the screen red with Color Filters</h2>
+      <ol class="steps">
+        <li><b>Open Color Filters</b><span>Choose <b>Apple menu → System Settings → Accessibility → Display</b> and scroll down to <b>Color Filters</b>.</span></li>
+        <li><b>Turn it on</b><span>Switch on <b>Color filters</b> and choose <b>Color Tint</b> as the filter type.</span></li>
+        <li><b>Pick red</b><span>Click the <b>Tint</b> color well and choose a deep red.</span></li>
+        <li><b>Make it stronger</b><span>Drag <b>Intensity</b> to the right until white looks red rather than pink.</span></li>
+        <li><b>Put it on a shortcut</b><span>In <b>System Settings → Accessibility → Shortcut</b>, tick <b>Color Filters</b>. Then <b>Option-Command-F5</b>, or three quick presses of Touch ID, switches the red on and off. If it's the only feature ticked, it switches straight away, with no panel in between.</span></li>
+      </ol>
+      <p>For the early evening, Night Shift is gentler: open <b>System Settings → Displays → Night Shift…</b>, drag <b>Color Temperature</b> to <b>More Warm</b> and choose <b>Sunset to Sunrise</b> or <b>Custom</b> hours. See <a href="night-shift-warmer.html">how to make Night Shift warmer</a> for more.</p>
+
+      <h2>What Night Shift and Color Filters can't do</h2>
+      <p>Night Shift lowers blue light but keeps plenty of green, so white turns orange, never red. Color Filters does get you red, but it's an accessibility setting made for other needs, so it has gaps for night use: it's a red wash over everything, it has no schedule, so you switch it on and off by hand every night, the Touch Bar stays white, and nothing in macOS makes the screen darker than its lowest brightness.</p>
+      <div class="table-wrap">
+        <table class="compare wide">
+          <thead><tr><th scope="col"></th><th scope="col">Night Shift</th><th scope="col">Color Filters (Color Tint)</th><th scope="col">Dozelight</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Warmest</th><td>About 2700K</td><td>Any tint, including red</td><td class="yes">1000K, or pure red</td></tr>
+            <tr><th scope="row">Red only, no blue or green</th><td class="no">No</td><td>A red wash over everything</td><td class="yes">Yes, with adjustable brightness</td></tr>
+            <tr><th scope="row">Darker than the lowest brightness</th><td class="no">No</td><td class="no">No</td><td class="yes">Extra Dim</td></tr>
+            <tr><th scope="row">Black pages with red text</th><td class="no">No</td><td class="no">No</td><td class="yes">Darkroom filter</td></tr>
+            <tr><th scope="row">Schedule</th><td>Sunset to sunrise, or custom hours</td><td class="no">No, switch it by hand</td><td class="yes">Gradual, around your bedtime</td></tr>
+            <tr><th scope="row">Touch Bar</th><td class="no">Stays white</td><td class="no">Stays white</td><td class="yes">Tinted to match</td></tr>
+            <tr><th scope="row">Price</th><td>Free, built in</td><td>Free, built in</td><td>$9.99 once, 14-day free trial</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Pure red with Dozelight</h2>
+      <p><a href="./">Dozelight</a> lives in the menu bar. Its warmth slider runs from 6500K down to 1000K, well past Night Shift's 2700K limit, and then one more step: <b>Red Only</b>, which switches blue and green off completely. It works with Night Shift on or off, and if Night Shift is on, Dozelight builds on its warmth.</p>
+      <ul>
+        <li><b>Red at bedtime, by itself.</b> Auto mode follows your bedtime, or dusk and dawn. It warms the screen gradually through the evening, switches to red after bedtime and fades back before you wake.</li>
+        <li><b>Darker than the lowest brightness.</b> <b>Extra Dim</b>, in the Filters menu, dims the picture down to 20% of its light, on top of the lowest backlight brightness.</li>
+        <li><b>Black pages, red text.</b> <b>Darkroom</b>, also in Filters, inverts the screen and keeps only red, the gentlest way to read late at night. Black &amp; White, Sepia, Invert Colors and High Contrast are there too.</li>
+        <li><b>The Touch Bar too.</b> On Apple silicon MacBook Pros with a Touch Bar, it turns red with the screen.</li>
+        <li><b>Keyboard and pointer.</b> Dozelight can turn the keyboard backlight off when the screen is at its warmest, and show a larger pointer with a deep red halo.</li>
+        <li><b>True colors when you need them.</b> Pause for an hour or until morning, or keep chosen apps, a photo editor say, untinted. Screenshots, recordings and screen sharing keep their normal colors either way.</li>
+        <li><b>Keyboard shortcuts.</b> <b>⌃⌥⌘D</b> turns it on or off, and <b>⌃⌥⌘→</b> and <b>←</b> step the warmth.</li>
+      </ul>
+      <p>Dozelight runs on macOS 13 Ventura or later, on Apple silicon and Intel, and is notarized by Apple. It costs $9.99 once, with a 14-day free trial, and one license covers up to 3 computers, Mac or Windows. It has no analytics or tracking.</p>
+
+      <h2>Questions</h2>
+      <details>
+        <summary>Can Night Shift turn the screen red?</summary>
+        <p>No. More Warm, about 2700K, is the end of the Night Shift slider, and it still keeps a lot of green. Red takes Color Filters or a separate app like Dozelight.</p>
+      </details>
+      <details>
+        <summary>How do I turn the red screen off?</summary>
+        <p>If you used Color Filters, switch off Color filters in System Settings → Accessibility → Display, or use your shortcut again. If the red came on by itself, three quick presses of Touch ID may have switched it. With Dozelight, click its menu bar icon and switch it off, or press ⌃⌥⌘D.</p>
+      </details>
+      <details>
+        <summary>Is red light better at night?</summary>
+        <p>Research suggests that the blue part of light has the strongest effect on melatonin, the hormone that helps you fall asleep, and red light the weakest. That's why the warmest settings keep only red. Dozelight and Night Shift are comfort tools, not medical products.</p>
+      </details>
+      <details>
+        <summary>Does the red tint show up in screenshots?</summary>
+        <p>Not with Dozelight. It changes the colors on the way to the display, so screenshots, recordings and screen sharing keep their true colors.</p>
+      </details>
+      <details>
+        <summary>Does it work on an external display?</summary>
+        <p>Yes. With more than one screen, you choose which ones Dozelight tints, so a color-critical monitor can stay neutral while the rest turn red.</p>
+      </details>
+      <details>
+        <summary>Is there something similar for Windows and iPhone?</summary>
+        <p>Yes. See <a href="red-screen-windows.html">how to make your screen red at night on Windows</a>, and our <a href="iphone.html">guide to a red screen at night on iPhone and iPad</a>.</p>
+      </details>
+
+      <h2>Sources</h2>
+      <ul>
+        <li>Apple Support. <a href="https://support.apple.com/en-us/102191">Use Night Shift on your Mac</a>.</li>
+        <li>Apple Support. <a href="https://support.apple.com/guide/mac-help/unac089/mac">Change Display settings for accessibility on Mac</a>.</li>
+        <li>Apple Support. <a href="https://support.apple.com/en-us/HT210978">Quickly turn accessibility features on or off on Mac</a>.</li>
+      </ul>
+      <p class="fineprint">Why red at night? See <a href="screens-and-sleep.html">screens, blue light and better sleep</a>, with its research sources.</p>
+
+      <div class="mac-cta">
+        <img src="assets/icon-144.png" alt="" width="64" height="64">
+        <div>
+          <h2>Pure red on your Mac, right at bedtime.</h2>
+          <p>Down to candlelight and Red Only, on your bedtime schedule, right from the menu bar. Try every feature free for 14 days.</p>
+          <a class="button" href="./">See Dozelight for Mac</a>
+        </div>
+      </div>
+      <p class="fineprint">Mac, macOS, Night Shift, Touch Bar and Touch ID are trademarks of Apple Inc. Dozelight is not affiliated with Apple.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><img src="assets/icon-64.png" alt="" width="24" height="24"> Dozelight</div>
+    <p>© 2026 Dozelight. Made for late nights.</p>
+    <p class="footer-links"><a href="./" data-choose="mac">Dozelight for Mac</a> · <a href="windows.html" data-choose="windows">Dozelight for Windows</a> · <a href="install.html">Mac install guide</a> · <a href="windows-install.html">Windows install guide</a> · <a href="changelog.html">What's new</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refunds.html">Refunds</a> · <a href="about.html">About</a> · <a href="mailto:dozelight@icloud.com">dozelight@icloud.com</a></p>
+    <p class="footer-links">Guides: <a href="screens-and-sleep.html">Screens and better sleep</a> · <a href="rest-your-eyes.html">Rest your eyes</a> · <a href="blue-light-filter.html">Blue light filter</a> · <a href="night-shift-warmer.html">Make Night Shift warmer</a> · <a href="red-screen-mac.html">Red screen on Mac</a> · <a href="red-screen-windows.html">Red screen on Windows</a> · <a href="compare.html">Night Shift vs Night Light vs f.lux</a> · <a href="iphone.html">iPhone &amp; iPad</a> · <a href="screen-darker.html">Darker than the lowest brightness</a> · <a href="red-screen-astronomy.html">Red screen for astronomy</a></p>
+  </footer>
+</body>
+</html>
